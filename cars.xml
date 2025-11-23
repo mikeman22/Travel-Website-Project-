@@ -1,0 +1,227 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<cars>
+  <car>
+    <carId>C101</carId>
+    <city>Dallas</city>
+    <type>Economy</type>
+    <pricePerDay>45</pricePerDay>
+    <availableUnits>19</availableUnits>
+  </car>
+  <car>
+    <carId>C102</carId>
+    <city>Dallas</city>
+    <type>Compact</type>
+    <pricePerDay>55</pricePerDay>
+    <availableUnits>15</availableUnits>
+  </car>
+  <car>
+    <carId>C103</carId>
+    <city>Dallas</city>
+    <type>Midsize</type>
+    <pricePerDay>65</pricePerDay>
+    <availableUnits>10</availableUnits>
+  </car>
+  <car>
+    <carId>C104</carId>
+    <city>Dallas</city>
+    <type>SUV</type>
+    <pricePerDay>80</pricePerDay>
+    <availableUnits>11</availableUnits>
+  </car>
+  <car>
+    <carId>C201</carId>
+    <city>Houston</city>
+    <type>Economy</type>
+    <pricePerDay>48</pricePerDay>
+    <availableUnits>18</availableUnits>
+  </car>
+  <car>
+    <carId>C202</carId>
+    <city>Houston</city>
+    <type>Compact</type>
+    <pricePerDay>58</pricePerDay>
+    <availableUnits>20</availableUnits>
+  </car>
+  <car>
+    <carId>C203</carId>
+    <city>Houston</city>
+    <type>Midsize</type>
+    <pricePerDay>68</pricePerDay>
+    <availableUnits>15</availableUnits>
+  </car>
+  <car>
+    <carId>C204</carId>
+    <city>Houston</city>
+    <type>SUV</type>
+    <pricePerDay>82</pricePerDay>
+    <availableUnits>10</availableUnits>
+  </car>
+  <car>
+    <carId>C301</carId>
+    <city>Austin</city>
+    <type>Economy</type>
+    <pricePerDay>50</pricePerDay>
+    <availableUnits>15</availableUnits>
+  </car>
+  <car>
+    <carId>C302</carId>
+    <city>Austin</city>
+    <type>Compact</type>
+    <pricePerDay>60</pricePerDay>
+    <availableUnits>15</availableUnits>
+  </car>
+  <car>
+    <carId>C303</carId>
+    <city>Austin</city>
+    <type>Midsize</type>
+    <pricePerDay>70</pricePerDay>
+    <availableUnits>10</availableUnits>
+  </car>
+  <car>
+    <carId>C304</carId>
+    <city>Austin</city>
+    <type>SUV</type>
+    <pricePerDay>85</pricePerDay>
+    <availableUnits>8</availableUnits>
+  </car>
+  <car>
+    <carId>C401</carId>
+    <city>San Antonio</city>
+    <type>Economy</type>
+    <pricePerDay>47</pricePerDay>
+    <availableUnits>16</availableUnits>
+  </car>
+  <car>
+    <carId>C402</carId>
+    <city>San Antonio</city>
+    <type>Compact</type>
+    <pricePerDay>57</pricePerDay>
+    <availableUnits>14</availableUnits>
+  </car>
+  <car>
+    <carId>C403</carId>
+    <city>San Antonio</city>
+    <type>Midsize</type>
+    <pricePerDay>67</pricePerDay>
+    <availableUnits>12</availableUnits>
+  </car>
+  <car>
+    <carId>C404</carId>
+    <city>San Antonio</city>
+    <type>SUV</type>
+    <pricePerDay>83</pricePerDay>
+    <availableUnits>10</availableUnits>
+  </car>
+  <car>
+    <carId>C501</carId>
+    <city>Los Angeles</city>
+    <type>Economy</type>
+    <pricePerDay>55</pricePerDay>
+    <availableUnits>25</availableUnits>
+  </car>
+  <car>
+    <carId>C502</carId>
+    <city>Los Angeles</city>
+    <type>Compact</type>
+    <pricePerDay>65</pricePerDay>
+    <availableUnits>20</availableUnits>
+  </car>
+  <car>
+    <carId>C503</carId>
+    <city>Los Angeles</city>
+    <type>Midsize</type>
+    <pricePerDay>75</pricePerDay>
+    <availableUnits>15</availableUnits>
+  </car>
+  <car>
+    <carId>C504</carId>
+    <city>Los Angeles</city>
+    <type>SUV</type>
+    <pricePerDay>90</pricePerDay>
+    <availableUnits>18</availableUnits>
+  </car>
+  <car>
+    <carId>C601</carId>
+    <city>San Francisco</city>
+    <type>Economy</type>
+    <pricePerDay>58</pricePerDay>
+    <availableUnits>22</availableUnits>
+  </car>
+  <car>
+    <carId>C602</carId>
+    <city>San Francisco</city>
+    <type>Compact</type>
+    <pricePerDay>68</pricePerDay>
+    <availableUnits>18</availableUnits>
+  </car>
+  <car>
+    <carId>C603</carId>
+    <city>San Francisco</city>
+    <type>Midsize</type>
+    <pricePerDay>78</pricePerDay>
+    <availableUnits>15</availableUnits>
+  </car>
+  <car>
+    <carId>C604</carId>
+    <city>San Francisco</city>
+    <type>SUV</type>
+    <pricePerDay>92</pricePerDay>
+    <availableUnits>10</availableUnits>
+  </car>
+  <car>
+    <carId>C701</carId>
+    <city>San Diego</city>
+    <type>Economy</type>
+    <pricePerDay>52</pricePerDay>
+    <availableUnits>17</availableUnits>
+  </car>
+  <car>
+    <carId>C702</carId>
+    <city>San Diego</city>
+    <type>Compact</type>
+    <pricePerDay>62</pricePerDay>
+    <availableUnits>15</availableUnits>
+  </car>
+  <car>
+    <carId>C703</carId>
+    <city>San Diego</city>
+    <type>Midsize</type>
+    <pricePerDay>72</pricePerDay>
+    <availableUnits>12</availableUnits>
+  </car>
+  <car>
+    <carId>C704</carId>
+    <city>San Diego</city>
+    <type>SUV</type>
+    <pricePerDay>88</pricePerDay>
+    <availableUnits>10</availableUnits>
+  </car>
+  <car>
+    <carId>C801</carId>
+    <city>San Jose</city>
+    <type>Economy</type>
+    <pricePerDay>54</pricePerDay>
+    <availableUnits>18</availableUnits>
+  </car>
+  <car>
+    <carId>C802</carId>
+    <city>San Jose</city>
+    <type>Compact</type>
+    <pricePerDay>64</pricePerDay>
+    <availableUnits>16</availableUnits>
+  </car>
+  <car>
+    <carId>C803</carId>
+    <city>San Jose</city>
+    <type>Midsize</type>
+    <pricePerDay>74</pricePerDay>
+    <availableUnits>13</availableUnits>
+  </car>
+  <car>
+    <carId>C804</carId>
+    <city>San Jose</city>
+    <type>SUV</type>
+    <pricePerDay>89</pricePerDay>
+    <availableUnits>11</availableUnits>
+  </car>
+</cars>

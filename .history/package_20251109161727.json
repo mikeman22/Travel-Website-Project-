@@ -1,0 +1,8 @@
+{
+  "name": "travel-deals",
+  "version": "1.0.0",
+  "description": "Static Travel Deals site (server removed)",
+  "main": "main.js",
+  "scripts": {},
+  "dependencies": {}
+}

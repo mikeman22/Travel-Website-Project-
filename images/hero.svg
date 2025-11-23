@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="900" height="500" viewBox="0 0 900 500" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid meet">
+  <defs>
+    <linearGradient id="bgSky" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0%" stop-color="#a8e6ff"/>
+      <stop offset="70%" stop-color="#eafaff"/>
+    </linearGradient>
+    <linearGradient id="bgAccent" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0%" stop-color="#6dd5ff"/>
+      <stop offset="100%" stop-color="#a5f0e6"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="900" height="500" fill="url(#bgSky)"/>
+
+  <!-- Decorative arc -->
+  <path d="M0 340 C180 260 360 260 540 320 C720 380 900 360 900 360 L900 500 L0 500 Z" fill="url(#bgAccent)" opacity="0.9"/>
+
+  <!-- Sun shape -->
+  <circle cx="720" cy="110" r="52" fill="#ffd57a" opacity="0.96"/>
+
+  <!-- Simplified airplane/flight line -->
+  <path d="M120 160 C220 120 340 90 460 110 C580 130 680 190 780 160" fill="none" stroke="#ffffff" stroke-width="3" stroke-dasharray="8 10" opacity="0.9"/>
+  <g transform="translate(760,150) scale(1)">
+    <path d="M0 0 L20 -6 L26 -2 L10 10 L14 14 L20 18 L16 24 L6 16 L0 0 Z" fill="#ffffff"/>
+  </g>
+
+  <!-- Foreground travel items -->
+  <g transform="translate(110,300)">
+    <rect x="0" y="0" width="150" height="90" rx="12" fill="#ffffff" opacity="0.95"/>
+    <rect x="12" y="12" width="46" height="66" rx="8" fill="#6dd5ff"/>
+    <rect x="70" y="16" width="66" height="44" rx="8" fill="#ffd57a"/>
+    <rect x="70" y="64" width="52" height="12" rx="6" fill="#ff8a80"/>
+  </g>
+
+  <!-- Balanced composition block -->
+  <g transform="translate(320,360)">
+    <rect x="0" y="0" width="360" height="8" rx="6" fill="#ffffff" opacity="0.6"/>
+    <rect x="0" y="18" width="260" height="8" rx="6" fill="#ffffff" opacity="0.45"/>
+  </g>
+  <!-- Large title for the placeholder image -->
+  <g transform="translate(60,120)" fill="#ffffff" font-family="Inter, Arial, Helvetica, sans-serif">
+    <text x="0" y="0" font-size="48" font-weight="700">Travel<span fill="#ffd57a">Deals</span></text>
+  </g>
+</svg>

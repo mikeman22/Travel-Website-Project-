@@ -1,0 +1,15 @@
+[
+  {
+    "bookingNumber": "B17627183366167071",
+    "createdAt": "2025-11-09T19:58:56.616Z",
+    "userId": "U17627183297329698",
+    "bookingRef": "B1762718336564",
+    "type": "flight",
+    "item": {
+      "flightId": "FL1009",
+      "origin": "Dallas",
+      {
+        "_removed": true,
+        "note": "Server-side bookings file removed — repository is now client-only. If you need a backup of previous bookings, keep a copy before overwriting."
+      }
+    "passengers": [

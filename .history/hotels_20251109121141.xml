@@ -1,0 +1,211 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<hotels>
+  <hotel>
+    <hotelId>H101</hotelId>
+    <name>Dallas Grand Hotel</name>
+    <city>Dallas</city>
+    <availableRooms>30</availableRooms>
+    <date>2024-09-15</date>
+    <pricePerNight>180</pricePerNight>
+  </hotel>
+  <hotel>
+    <hotelId>H102</hotelId>
+    <name>Uptown Dallas Suites</name>
+    <city>Dallas</city>
+    <availableRooms>25</availableRooms>
+    <date>2024-09-15</date>
+    <pricePerNight>220</pricePerNight>
+  </hotel>
+  <hotel>
+    <hotelId>H103</hotelId>
+    <name>Dallas Budget Inn</name>
+    <city>Dallas</city>
+    <availableRooms>50</availableRooms>
+    <date>2024-09-15</date>
+    <pricePerNight>90</pricePerNight>
+  </hotel>
+  <hotel>
+    <hotelId>H104</hotelId>
+    <name>Arlington Plaza Hotel</name>
+    <city>Arlington</city>
+    <availableRooms>18</availableRooms>
+    <date>2024-09-15</date>
+    <pricePerNight>125</pricePerNight>
+  </hotel>
+  <hotel>
+    <hotelId>H105</hotelId>
+    <name>Arlington Comfort Suites</name>
+    <city>Arlington</city>
+    <availableRooms>12</availableRooms>
+    <date>2024-09-15</date>
+    <pricePerNight>99</pricePerNight>
+  </hotel>
+  <hotel>
+    <hotelId>H201</hotelId>
+    <name>Houston Central</name>
+    <city>Houston</city>
+    <availableRooms>40</availableRooms>
+    <date>2024-09-15</date>
+    <pricePerNight>170</pricePerNight>
+  </hotel>
+  <hotel>
+    <hotelId>H202</hotelId>
+    <name>Galleria Suites Houston</name>
+    <city>Houston</city>
+    <availableRooms>20</availableRooms>
+    <date>2024-09-15</date>
+    <pricePerNight>210</pricePerNight>
+  </hotel>
+  <hotel>
+    <hotelId>H203</hotelId>
+    <name>Space City Motel</name>
+    <city>Houston</city>
+    <availableRooms>30</availableRooms>
+    <date>2024-09-15</date>
+    <pricePerNight>100</pricePerNight>
+  </hotel>
+  <hotel>
+    <hotelId>H301</hotelId>
+    <name>Austin Downtown</name>
+    <city>Austin</city>
+    <availableRooms>30</availableRooms>
+    <date>2024-09-15</date>
+    <pricePerNight>190</pricePerNight>
+  </hotel>
+  <hotel>
+    <hotelId>H302</hotelId>
+    <name>6th Street B&amp;B</name>
+    <city>Austin</city>
+    <availableRooms>15</availableRooms>
+    <date>2024-09-15</date>
+    <pricePerNight>240</pricePerNight>
+  </hotel>
+  <hotel>
+    <hotelId>H303</hotelId>
+    <name>South Congress Hotel</name>
+    <city>Austin</city>
+    <availableRooms>20</availableRooms>
+    <date>2024-09-15</date>
+    <pricePerNight>200</pricePerNight>
+  </hotel>
+  <hotel>
+    <hotelId>H401</hotelId>
+    <name>San Antonio Riverwalk</name>
+    <city>San Antonio</city>
+    <availableRooms>50</availableRooms>
+    <date>2024-09-15</date>
+    <pricePerNight>175</pricePerNight>
+  </hotel>
+  <hotel>
+    <hotelId>H402</hotelId>
+    <name>The Alamo Hotel</name>
+    <city>San Antonio</city>
+    <availableRooms>30</availableRooms>
+    <date>2024-09-15</date>
+    <pricePerNight>150</pricePerNight>
+  </hotel>
+  <hotel>
+    <hotelId>H403</hotelId>
+    <name>San Antonio Suites</name>
+    <city>San Antonio</city>
+    <availableRooms>20</availableRooms>
+    <date>2024-09-15</date>
+    <pricePerNight>130</pricePerNight>
+  </hotel>
+  <hotel>
+    <hotelId>H501</hotelId>
+    <name>LA Central</name>
+    <city>Los Angeles</city>
+    <availableRooms>60</availableRooms>
+    <date>2024-09-15</date>
+    <pricePerNight>200</pricePerNight>
+  </hotel>
+  <hotel>
+    <hotelId>H502</hotelId>
+    <name>Hollywood Hills Hotel</name>
+    <city>Los Angeles</city>
+    <availableRooms>20</availableRooms>
+    <date>2024-09-15</date>
+    <pricePerNight>300</pricePerNight>
+  </hotel>
+  <hotel>
+    <hotelId>H503</hotelId>
+    <name>Santa Monica Pier Inn</name>
+    <city>Los Angeles</city>
+    <availableRooms>30</availableRooms>
+    <date>2024-09-15</date>
+    <pricePerNight>250</pricePerNight>
+  </hotel>
+  <hotel>
+    <hotelId>H601</hotelId>
+    <name>SF Bay View</name>
+    <city>San Francisco</city>
+    <availableRooms>40</availableRooms>
+    <date>2024-09-15</date>
+    <pricePerNight>280</pricePerNight>
+  </hotel>
+  <hotel>
+    <hotelId>H602</hotelId>
+    <name>Golden Gate Hotel</name>
+    <city>San Francisco</city>
+    <availableRooms>25</availableRooms>
+    <date>2024-09-15</date>
+    <pricePerNight>220</pricePerNight>
+  </hotel>
+  <hotel>
+    <hotelId>H603</hotelId>
+    <name>Fisherman's Wharf Inn</name>
+    <city>San Francisco</city>
+    <availableRooms>30</availableRooms>
+    <date>2024-09-15</date>
+    <pricePerNight>240</pricePerNight>
+  </hotel>
+  <hotel>
+    <hotelId>H701</hotelId>
+    <name>San Diego Gaslamp</name>
+    <city>San Diego</city>
+    <availableRooms>30</availableRooms>
+    <date>2024-09-15</date>
+    <pricePerNight>190</pricePerNight>
+  </hotel>
+  <hotel>
+    <hotelId>H702</hotelId>
+    <name>La Jolla Cove Suites</name>
+    <city>San Diego</city>
+    <availableRooms>15</availableRooms>
+    <date>2024-09-15</date>
+    <pricePerNight>260</pricePerNight>
+  </hotel>
+  <hotel>
+    <hotelId>H703</hotelId>
+    <name>San Diego Mission Bay</name>
+    <city>San Diego</city>
+    <availableRooms>25</availableRooms>
+    <date>2024-09-15</date>
+    <pricePerNight>210</pricePerNight>
+  </hotel>
+  <hotel>
+    <hotelId>H801</hotelId>
+    <name>San Jose Tech Hub</name>
+    <city>San Jose</city>
+    <availableRooms>40</availableRooms>
+    <date>2024-09-15</date>
+    <pricePerNight>180</pricePerNight>
+  </hotel>
+  <hotel>
+    <hotelId>H802</hotelId>
+    <name>Silicon Valley Suites</name>
+    <city>San Jose</city>
+    <availableRooms>20</availableRooms>
+    <date>2024-09-15</date>
+    <pricePerNight>230</pricePerNight>
+  </hotel>
+  <hotel>
+    <hotelId>H803</hotelId>
+    <name>San Jose Airport Inn</name>
+    <city>San Jose</city>
+    <availableRooms>30</availableRooms>
+    <date>2024-09-15</date>
+    <pricePerNight>140</pricePerNight>
+  </hotel>
+</hotels>

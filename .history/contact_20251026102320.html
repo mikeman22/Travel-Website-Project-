@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Contact Us — Travel Deals</title>
+  <link rel="stylesheet" href="mystyle.css">
+  <script defer src="main.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="brand">
+      <h1 class="logo">Travel<span>Deals</span></h1>
+      <div id="datetime" class="datetime"></div>
+    </div>
+    <nav class="site-nav" aria-label="Main navigation">
+      <button class="nav-toggle" aria-controls="nav-list" aria-expanded="false">☰</button>
+      <ul id="nav-list" class="nav-list">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="flights.html">Flights</a></li>
+        <li><a href="stays.html">Stays</a></li>
+        <li><a href="cars.html">Cars</a></li>
+  <li><a href="cruises.html">Cruises</a></li>
+  <li><a href="cart.html">Cart (<span id="cartCount">0</span>)</a></li>
+  <li><a href="contact.html" class="active">Contact</a></li>
+      </ul>
+    </nav>
+    <div class="controls">
+      <label>Font:
+        <select id="fontSizeCtrl">
+          <option value="16">Default</option>
+          <option value="14">Small</option>
+          <option value="18">Large</option>
+          <option value="20">Extra</option>
+        </select>
+      </label>
+      <label>
+        Background:
+        <input id="bgColorCtrl" type="color" value="#ffffff"/>
+      </label>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="page-hero page-hero--contact animated-zoom">
+      <h2>Contact Us</h2>
+      <p>Please provide accurate information so we can respond.</p>
+    </section>
+
+    <section class="form-card slide-in">
+      <form id="contactForm" novalidate>
+        <div class="row">
+          <label>First name: <input id="firstName" required /></label>
+          <label>Last name: <input id="lastName" required /></label>
+        </div>
+
+        <label>Phone: <input id="phone" placeholder="(123) 456-7890" /></label>
+
+        <label>Email: <input id="email" type="email" /></label>
+
+        <div class="row">
+          <label><input type="radio" name="gender" value="male"> Male</label>
+          <label><input type="radio" name="gender" value="female"> Female</label>
+          <label><input type="radio" name="gender" value="other"> Other</label>
+        </div>
+
+        <label>Comment:
+          <textarea id="comment" rows="4" placeholder="At least 10 characters"></textarea>
+        </label>
+
+        <div class="row actions">
+          <button class="btn primary" type="submit">Submit</button>
+          <button class="btn" type="reset">Reset</button>
+        </div>
+      </form>
+
+      <div id="contactResults" class="results animated-fade"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <small>Contact — Travel Deals</small>
+  </footer>
+</body>
+</html>

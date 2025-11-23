@@ -1,0 +1,254 @@
+
+:root{
+  --primary:#0b7dda;
+  --accent:#ff6b6b;
+  --bg:#ffffff;
+  --text:#222;
+  --card:#f8f9fb;
+  --radius:12px;
+  --container-max:1200px;
+  font-size:16px;
+  --line-height:1.6;
+  --shadow: 0 8px 20px rgba(12,20,40,0.08);
+}
+
+/* Basic reset */
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{height:100%;background:var(--bg);color:var(--text);font-family:Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;}
+a{color:inherit;text-decoration:none}
+.container{max-width:var(--container-max);margin:24px auto;padding:16px}
+
+/* Add this below .features section styling */
+.features {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 24px; /* adds space between cards */
+  margin-top: 24px;
+}
+
+.features .card {
+  transition: transform 0.28s ease, box-shadow 0.28s ease;
+  padding:20px;
+}
+
+.features .card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+}
+
+/* Header */
+.site-header{display:flex;align-items:center;justify-content:space-between;padding:12px 20px;background:linear-gradient(90deg,#f7fbff,#ffffff);box-shadow:var(--shadow);position:sticky;top:0;z-index:50;border-bottom:1px solid rgba(0,0,0,0.03)}
+.site-header{display:flex;align-items:center;justify-content:space-between;padding:14px 22px;background:linear-gradient(90deg,#f7fbff,#ffffff);box-shadow:var(--shadow);position:sticky;top:0;z-index:50;border-bottom:1px solid rgba(0,0,0,0.03)}
+.brand{display:flex;align-items:center;gap:16px}
+.logo{font-weight:700;letter-spacing:0.2px}
+.logo span{color:var(--accent)}
+.datetime{font-size:0.95rem;color:#555}
+
+/* Nav */
+.site-nav{display:flex;align-items:center}
+.nav-list{list-style:none;display:flex;gap:12px}
+.nav-list{list-style:none;display:flex;gap:16px}
+.nav-list a{padding:8px 12px;border-radius:8px;transition:all .2s}
+.nav-list a:hover{background:#eef6ff}
+.nav-toggle{display:none}
+
+/* Controls */
+.controls{display:flex;gap:8px;align-items:center}
+.controls label{font-size:0.9rem}
+
+/* Hero (home) */
+.hero{
+  display:grid;
+  grid-template-columns:1fr 360px;
+  gap:22px;
+  margin:24px 0;
+  align-items:stretch; /* allow both columns to match height */
+  padding:32px;
+  background:linear-gradient(180deg,#fff,#fbfdff);
+  border-radius:12px;
+  box-shadow:var(--shadow);
+  overflow:hidden;
+  position:relative;
+}
+
+/* Page hero (other pages) */
+.page-hero{
+  display:block;
+  margin:24px 0;
+  padding:22px;
+  background:linear-gradient(180deg,#fff,#fbfdff);
+  border-radius:12px;
+  box-shadow:var(--shadow);
+  position:relative;
+}
+
+/* Themed page-hero variants */
+.page-hero--flights{background:linear-gradient(180deg,#eaf8ff,#f7fdff);}
+.page-hero--flights::after{content:"✈️";position:absolute;right:28px;top:12px;font-size:84px;opacity:0.08;pointer-events:none}
+
+.page-hero--cruises{background:linear-gradient(180deg,#f0fbff,#e8f9ff);}
+.page-hero--cruises::after{content:"🛳️";position:absolute;right:28px;top:12px;font-size:84px;opacity:0.08;pointer-events:none}
+
+.page-hero--cars{background:linear-gradient(180deg,#fff7ec,#fffdf7);}
+.page-hero--cars::after{content:"🚗";position:absolute;right:28px;top:12px;font-size:84px;opacity:0.08;pointer-events:none}
+
+.page-hero--contact{background:linear-gradient(180deg,#fffafc,#fffefc);}
+.page-hero--contact::after{content:"✉️";position:absolute;right:28px;top:12px;font-size:84px;opacity:0.08;pointer-events:none}
+.hero-image{
+  min-height:240px; /* match visual height with hero-content */
+  border-radius:12px;
+  background: linear-gradient(135deg,var(--primary),#6dd5ff);
+  box-shadow: inset 0 -30px 60px rgba(255,255,255,0.06);
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  overflow:hidden;
+  justify-self:center; /* center the image cell in the grid */
+  transform:none;
+}
+.hero-image img{
+  max-width:100%;
+  max-height:100%;
+  object-fit:contain;
+  border-radius:12px;
+  display:block;
+}
+.hero::before{
+  content:"";
+  position:absolute;
+  inset:0;
+  background:radial-gradient(600px 200px at 85% 40%, rgba(11,125,218,0.06), transparent 30%), linear-gradient(180deg, rgba(255,255,255,0.4), rgba(255,255,255,0));
+  pointer-events:none;
+}
+
+/* Glass panel for the text area */
+.hero-content{background:rgba(255,255,255,0.7);backdrop-filter:blur(6px);padding:20px;border-radius:12px;box-shadow:0 6px 18px rgba(12,20,40,0.06)}
+.hero-content h2{font-size:1.8rem}
+.hero-content p{color:rgba(0,0,0,0.66);font-size:1rem}
+
+/* framed decorative image */
+.hero-image{padding:10px;background:linear-gradient(135deg,rgba(11,125,218,0.06),rgba(109,213,255,0.03));}
+.hero-image .frame{
+  border-radius:10px;overflow:hidden;transform:rotate(-3deg);transition:transform .36s ease, box-shadow .36s ease;box-shadow:0 12px 30px rgba(12,20,40,0.12);background:white;
+}
+.hero-image .frame{width:360px;height:100%;display:block}
+.hero-image .frame img{display:block;width:100%;height:100%;object-fit:cover}
+.hero-image:hover .frame{transform:rotate(0deg) translateY(-4px);box-shadow:0 18px 40px rgba(12,20,40,0.18)}
+.hero-content{min-height:240px;display:flex;flex-direction:column;justify-content:center}
+.hero-content h2{font-size:1.6rem;margin-bottom:18px}
+/* ensure paragraphs and headings have noticeable breathing room */
+.hero-content p,
+.page-hero p,
+.hero-content h2,
+.page-hero h2,
+.card h1,
+.card h2,
+.card h3,
+.card p {
+  display:block;
+  margin-bottom:16px !important;
+}
+.btn{display:inline-block;padding:10px 14px;border-radius:10px;background:transparent;border:1px solid rgba(0,0,0,0.06);cursor:pointer}
+.btn.primary{display:inline-block;background:var(--primary);color:white;border:0;box-shadow:0 8px 18px rgba(11,125,218,0.18)}
+
+/* Keep hero panel buttons sized to their content instead of stretching
+   (in a column flex container children default to stretch across the cross axis) */
+.hero-content .btn {
+  align-self: flex-start;
+  width: auto;
+  white-space: nowrap;
+}
+
+/* Cards & forms */
+.card, .form-card{background:var(--card);padding:18px;border-radius:12px;box-shadow:var(--shadow)}
+.card, .form-card{background:var(--card);padding:24px;border-radius:12px;box-shadow:var(--shadow)}
+/* stronger separation between text and buttons */
+.card .btn,
+.hero .btn,
+.page-hero .btn,
+.features .card .btn {
+  margin-top:12px !important;
+  display:inline-block;
+}
+.form-card label{display:block;margin-bottom:10px}
+.row{display:flex;gap:12px;flex-wrap:wrap}
+.date-row input[type="date"], input[type="text"], input[type="email"], input[type="number"], select, textarea{width:100%;padding:10px;border-radius:8px;border:1px solid rgba(0,0,0,0.08)}
+.actions{display:flex;gap:12px;margin-top:12px}
+
+/* Passenger form */
+.icon-btn{font-size:18px;padding:8px;border-radius:8px;border:1px solid rgba(0,0,0,0.06);cursor:pointer}
+.hidden{display:none}
+.passenger-form{display:flex;gap:8px;align-items:center;padding:8px;background:#fff;border-radius:8px;border:1px solid rgba(0,0,0,0.04)}
+/* Ensure .hidden on the passenger form takes precedence over the .passenger-form display rule */
+.passenger-form.hidden{display:none !important}
+
+/* Results */
+.results{margin-top:12px;padding:12px;border-radius:10px;background:linear-gradient(180deg,#fff,#f6fbff);border:1px solid rgba(0,0,0,0.03)}
+.results{margin-top:16px;padding:16px;border-radius:10px;background:linear-gradient(180deg,#fff,#f6fbff);border:1px solid rgba(0,0,0,0.03)}
+.result-item{padding:8px 10px;border-radius:8px;background:white;margin-bottom:8px;box-shadow:0 6px 12px rgba(12,20,40,0.04)}
+.result-item{padding:12px 14px;border-radius:8px;background:white;margin-bottom:12px;box-shadow:0 6px 12px rgba(12,20,40,0.04)}
+
+/* Footer */
+.site-footer{padding:18px;text-align:center;color:#666}
+.site-footer{padding:28px 18px;text-align:center;color:#666}
+
+/* Animations */
+@keyframes zoomIn {from{transform:scale(.98);opacity:0}to{transform:scale(1);opacity:1}}
+.animated-zoom{animation:zoomIn .6s ease both}
+@keyframes fadeIn {from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+.animated-fade{animation:fadeIn .45s ease both}
+.slide-in{opacity:0;transform:translateY(8px);animation:fadeIn .6s ease .08s forwards}
+.delay-1{animation-delay:.12s}
+.delay-2{animation-delay:.2s}
+
+/* Responsive breakpoints */
+@media (max-width:599px){ /* mobile */
+  .hero, .page-hero{grid-template-columns:1fr;margin:12px 0;padding:18px}
+  .nav-list{display:none;position:absolute;left:0;top:64px;background:white;flex-direction:column;width:100%;padding:12px}
+  .nav-toggle{display:block}
+  .controls{display:none}
+}
+@media (min-width:600px) and (max-width:899px){ /* tablet */
+  .hero, .page-hero{grid-template-columns:1fr;gap:12px;margin: 12px}
+  .nav-list{gap:10px}
+}
+@media (min-width:900px) and (max-width:1199px){ /* laptop */
+  .hero{grid-template-columns:1fr 300px}
+}
+@media (min-width:1200px) and (max-width:1599px){ /* medium monitor */
+  .hero{grid-template-columns:1fr 360px}
+}
+@media (min-width:1600px){ /* large monitor */
+  :root{--container-max:1500px}
+  .hero{grid-template-columns:1fr 420px}
+}
+
+/* small utility */
+.error{border-color: #ff6b6b !important; box-shadow:0 6px 12px rgba(255,107,107,0.06);}
+small.note{color:#666;font-size:0.9rem}
+
+/* Validation error state for inputs */
+.error{outline:2px solid rgba(255,107,107,0.9);box-shadow:0 6px 12px rgba(255,107,107,0.06);} 
+
+/* Ensure subsequent sections on a themed page share the same background */
+/* Place these after form/card rules so they override the default white card background */
+.page-hero--flights,
+.page-hero--flights ~ section {
+  background:linear-gradient(180deg,#eaf8ff,#f7fdff);
+}
+.page-hero--cruises,
+.page-hero--cruises ~ section {
+  background:linear-gradient(180deg,#f0fbff,#e8f9ff);
+}
+.page-hero--cars,
+.page-hero--cars ~ section {
+  background:linear-gradient(180deg,#fff7ec,#fffdf7);
+}
+.page-hero--contact,
+.page-hero--contact ~ section {
+  background:linear-gradient(180deg,#fffafc,#fffefc);
+}
+.page-hero--stays,
+.page-hero--stays ~ section {
+  background:linear-gradient(180deg,#f9fbff,#f3fbff);
+}

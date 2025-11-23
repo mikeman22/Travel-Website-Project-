@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Flights — Travel Deals</title>
+  <link rel="stylesheet" href="mystyle.css">
+  <!-- Fallback embedded dataset to support running via file:// without a server -->
+  <script src="flights-data.js"></script>
+  <script defer src="main.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="brand">
+      <h1 class="logo">Travel<span>Deals</span></h1>
+      <div id="datetime" class="datetime"></div>
+    </div>
+    <nav class="site-nav" aria-label="Main navigation">
+      <button class="nav-toggle" aria-controls="nav-list" aria-expanded="false">☰</button>
+      <ul id="nav-list" class="nav-list">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="flights.html" class="active">Flights</a></li>
+        <li><a href="stays.html">Stays</a></li>
+        <li><a href="cars.html">Cars</a></li>
+  <li><a href="cruises.html">Cruises</a></li>
+  <li><a href="cart.html">Cart (<span id="cartCount">0</span>)</a></li>
+  <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+    <div class="controls">
+      <label>Font:
+        <select id="fontSizeCtrl">
+          <option value="16">Default</option>
+          <option value="14">Small</option>
+          <option value="18">Large</option>
+          <option value="20">Extra</option>
+        </select>
+      </label>
+      <label>
+        Background:
+        <input id="bgColorCtrl" type="color" value="#ffffff"/>
+      </label>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="page-hero page-hero--flights animated-zoom">
+      <h2>Find Flights</h2>
+      <p>Choose one-way or round trip, enter cities, dates and passenger details.</p>
+    </section>
+
+    <section class="form-card slide-in">
+      <form id="flightForm" novalidate>
+        <div class="row">
+          <label>
+            Trip type:
+            <select id="tripType" name="tripType">
+              <option value="oneway">One-way</option>
+              <option value="round">Round-trip</option>
+            </select>
+          </label>
+
+          <label>
+            Origin:
+            <input id="origin" name="origin" placeholder="e.g., Dallas" list="cities" autocomplete="off" />
+            </label>
+
+          <label>
+            Destination:
+            <input id="destination" name="destination" placeholder="e.g., Los Angeles" list="cities" autocomplete="off" />
+            </label>
+
+          <datalist id="cities">
+            <option value="Austin">
+            <option value="Dallas">
+            <option value="Houston">
+            <option value="San Antonio">
+            <option value="Los Angeles">
+            <option value="San Diego">
+            <option value="San Francisco">
+            <option value="San Jose">
+          </datalist>
+          
+        </div>
+
+        <div class="row date-row">
+          <label>
+            Departure:
+            <input id="departDate" type="date" name="departDate" />
+          </label>
+
+          <label id="returnLabel" style="display:none">
+            Return:
+            <input id="returnDate" type="date" name="returnDate" />
+          </label>
+        </div>
+
+        <div class="row passenger-row">
+          <button id="passengerToggle" type="button" class="icon-btn" title="Passengers" aria-controls="passengerForm" aria-expanded="false">👥</button>
+          <div id="passengerForm" class="passenger-form hidden" role="group" aria-hidden="true">
+            <label>Adults: <input id="pAdults" type="number" min="0" max="4" value="1" /></label>
+            <label>Children: <input id="pChildren" type="number" min="0" max="4" value="0" /></label>
+            <label>Infants: <input id="pInfants" type="number" min="0" max="4" value="0" /></label>
+          </div>
+        </div>
+
+        <div class="row actions">
+          <button class="btn primary" id="searchFlights" type="submit">Search</button>
+          <button class="btn" type="reset">Reset</button>
+        </div>
+      </form>
+
+      <div id="flightResults" class="results animated-fade"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <small>Flights — Travel Deals</small>
+  </footer>
+</body>
+</html>

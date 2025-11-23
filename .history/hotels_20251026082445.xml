@@ -1,0 +1,163 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<hotels>
+  <hotel>
+    <hotelId>H001</hotelId>
+    <name>Downtown Dallas Inn</name>
+    <city>Dallas</city>
+    <availableRooms>10</availableRooms>
+    <date>2024-09-15</date>
+    <pricePerNight>120</pricePerNight>
+  </hotel>
+  <hotel>
+    <hotelId>H002</hotelId>
+    <name>LA Seaside Hotel</name>
+    <city>Los Angeles</city>
+    <availableRooms>6</availableRooms>
+    <date>2024-09-15</date>
+    <pricePerNight>180</pricePerNight>
+  </hotel>
+  <hotel>
+    <hotelId>H003</hotelId>
+    <name>Houston Grand</name>
+    <city>Houston</city>
+    <availableRooms>8</availableRooms>
+    <date>2024-09-15</date>
+    <pricePerNight>150</pricePerNight>
+  </hotel>
+  <hotel>
+    <hotelId>H004</hotelId>
+    <name>San Diego Bay Resort</name>
+    <city>San Diego</city>
+    <availableRooms>7</availableRooms>
+    <date>2024-09-15</date>
+    <pricePerNight>200</pricePerNight>
+  </hotel>
+  <hotel>
+    <hotelId>H005</hotelId>
+    <name>Austin Central Hotel</name>
+    <city>Austin</city>
+    <availableRooms>9</availableRooms>
+    <date>2024-09-15</date>
+    <pricePerNight>130</pricePerNight>
+  </hotel>
+  <hotel>
+    <hotelId>H006</hotelId>
+    <name>Fort Worth Suites</name>
+    <city>Fort Worth</city>
+    <availableRooms>5</availableRooms>
+    <date>2024-09-15</date>
+    <pricePerNight>110</pricePerNight>
+  </hotel>
+  <hotel>
+    <hotelId>H007</hotelId>
+    <name>San Francisco Boutique</name>
+    <city>San Francisco</city>
+    <availableRooms>6</availableRooms>
+    <date>2024-09-15</date>
+    <pricePerNight>210</pricePerNight>
+  </hotel>
+  <hotel>
+    <hotelId>H008</hotelId>
+    <name>El Paso Comfort</name>
+    <city>El Paso</city>
+    <availableRooms>12</availableRooms>
+    <date>2024-09-15</date>
+    <pricePerNight>95</pricePerNight>
+  </hotel>
+  <hotel>
+    <hotelId>H009</hotelId>
+    <name>San Jose Business Inn</name>
+    <city>San Jose</city>
+    <availableRooms>8</availableRooms>
+    <date>2024-09-15</date>
+    <pricePerNight>140</pricePerNight>
+  </hotel>
+  <hotel>
+    <hotelId>H010</hotelId>
+    <name>Plano Comforts</name>
+    <city>Plano</city>
+    <availableRooms>7</availableRooms>
+    <date>2024-09-15</date>
+    <pricePerNight>115</pricePerNight>
+  </hotel>
+  <hotel>
+    <hotelId>H011</hotelId>
+    <name>Long Beach Harbor</name>
+    <city>Long Beach</city>
+    <availableRooms>6</availableRooms>
+    <date>2024-09-15</date>
+    <pricePerNight>170</pricePerNight>
+  </hotel>
+  <hotel>
+    <hotelId>H012</hotelId>
+    <name>Fresno Inn</name>
+    <city>Fresno</city>
+    <availableRooms>10</availableRooms>
+    <date>2024-09-15</date>
+    <pricePerNight>90</pricePerNight>
+  </hotel>
+  <hotel>
+    <hotelId>H013</hotelId>
+    <name>Riverside Retreat</name>
+    <city>Riverside</city>
+    <availableRooms>9</availableRooms>
+    <date>2024-09-15</date>
+    <pricePerNight>100</pricePerNight>
+  </hotel>
+  <hotel>
+    <hotelId>H014</hotelId>
+    <name>Oxnard Shores</name>
+    <city>Oxnard</city>
+    <availableRooms>5</availableRooms>
+    <date>2024-09-15</date>
+    <pricePerNight>160</pricePerNight>
+  </hotel>
+  <hotel>
+    <hotelId>H015</hotelId>
+    <name>Modesto Motel</name>
+    <city>Modesto</city>
+    <availableRooms>11</availableRooms>
+    <date>2024-09-15</date>
+    <pricePerNight>85</pricePerNight>
+  </hotel>
+  <hotel>
+    <hotelId>H016</hotelId>
+    <name>Anaheim Resort Stay</name>
+    <city>Anaheim</city>
+    <availableRooms>4</availableRooms>
+    <date>2024-09-15</date>
+    <pricePerNight>220</pricePerNight>
+  </hotel>
+  <hotel>
+    <hotelId>H017</hotelId>
+    <name>Santa Ana Comfort</name>
+    <city>Santa Ana</city>
+    <availableRooms>8</availableRooms>
+    <date>2024-09-15</date>
+    <pricePerNight>110</pricePerNight>
+  </hotel>
+  <hotel>
+    <hotelId>H018</hotelId>
+    <name>Glendale Suites</name>
+    <city>Glendale</city>
+    <availableRooms>7</availableRooms>
+    <date>2024-09-15</date>
+    <pricePerNight>125</pricePerNight>
+  </hotel>
+  <hotel>
+    <hotelId>H019</hotelId>
+    <name>Huntington Beach Bay</name>
+    <city>Huntington Beach</city>
+    <availableRooms>6</availableRooms>
+    <date>2024-09-15</date>
+    <pricePerNight>175</pricePerNight>
+  </hotel>
+  <hotel>
+    <hotelId>H020</hotelId>
+    <name>Santa Clarita Inn</name>
+    <city>Santa Clarita</city>
+    <availableRooms>10</availableRooms>
+    <date>2024-09-15</date>
+    <pricePerNight>105</pricePerNight>
+  </hotel>
+</hotels>

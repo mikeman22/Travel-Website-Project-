@@ -1,0 +1,127 @@
+[
+  {
+    "bookingNumber": "Bmhshzj91-wuolkd",
+    "createdAt": "2025-11-10T02:02:54.133Z",
+    "userId": "U17627401740954002",
+    "bookingRef": "B1762740174095",
+    "type": "flight",
+    "item": {
+      "flightId": "FL1009",
+      "origin": "Dallas",
+      "destination": "San Francisco",
+      "departureDate": "2024-09-08",
+      "departureTime": "13:00"
+    },
+    "passengers": [
+      {
+        "first": "Vishnu",
+        "last": "K V",
+        "dob": "2025-11-05",
+        "ssn": "121-23-2124",
+        "category": "adult"
+      }
+    ],
+    "contactPhone": "(121)323-2424",
+    "totalPrice": 240
+  },
+  {
+    "bookingNumber": "Bmhsi2kl9-l7r9pq",
+    "createdAt": "2025-11-10T02:05:15.837Z",
+    "userId": "U17627401740954002",
+    "bookingRef": "B1762740315814",
+    "type": "hotel",
+    "item": {
+      "hotelId": "H101",
+      "hotelName": "Dallas Grand Hotel",
+      "city": "Dallas",
+      "pricePerNight": 180,
+      "checkIn": "2024-11-26",
+      "checkOut": "2024-12-01"
+    },
+    "rooms": 2,
+    "guests": {
+      "adults": 4,
+      "children": 0,
+      "infants": 0
+    },
+    "contactPhone": "(123)294-8395",
+    "totalPrice": 1800
+  },
+  {
+    "bookingNumber": "Bmhsi5z5m-psh1qd",
+    "createdAt": "2025-11-10T02:07:54.682Z",
+    "userId": "U17627401740954002",
+    "bookingRef": "B1762740474665",
+    "type": "hotel",
+    "item": {
+      "hotelId": "H101",
+      "hotelName": "Dallas Grand Hotel",
+      "city": "Dallas",
+      "pricePerNight": 180,
+      "checkIn": "2024-11-06",
+      "checkOut": "2024-12-01"
+    },
+    "rooms": 2,
+    "guests": {
+      "adults": 4,
+      "children": 0,
+      "infants": 0
+    },
+    "contactPhone": "(123)985-3859",
+    "totalPrice": 9000
+  },
+  {
+    "bookingNumber": "Bmhska11u-dp9h2f",
+    "createdAt": "2025-11-10T03:07:02.995Z",
+    "userId": "U17627401740954002",
+    "bookingRef": "B1762744022947",
+    "type": "car",
+    "item": {
+      "carId": "C101",
+      "city": "Dallas",
+      "type": "Economy"
+    },
+    "contactPhone": "(123)234-6765"
+  },
+  {
+    "bookingNumber": "Bmhskg7le-1yb2cb",
+    "createdAt": "2025-11-10T03:11:51.410Z",
+    "userId": "U17627401740954002",
+    "bookingRef": "B1762744311396",
+    "type": "car",
+    "item": {
+      "carId": "C104",
+      "city": "Dallas",
+      "type": "SUV",
+      "pricePerDay": 80,
+      "availableUnits": 12
+    },
+    "passengers": [],
+    "contactPhone": "(123)243-4535"
+  },
+  {
+    "bookingNumber": "Bmib3dlqs-91m09x",
+    "createdAt": "2025-11-23T02:21:33.652Z",
+    "userId": "U17627454613548594",
+    "bookingRef": "B1763864493595",
+    "type": "flight",
+    "item": {
+      "flightId": "FL1001",
+      "origin": "Dallas",
+      "destination": "Houston",
+      "departureDate": "2024-09-08",
+      "departureTime": "09:00"
+    },
+    "passengers": [
+      {
+        "first": "M",
+        "last": "B",
+        "dob": "2000-09-08",
+        "ssn": "324-23-4234",
+        "category": "adult"
+      }
+    ],
+    "contactPhone": "(234)234-2342",
+    "totalPrice": 120
+  }
+]
